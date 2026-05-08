@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>Foodzy - Product Detail</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+  <body>
+
+
+    <header class="header">
+
+      <nav class="nav-top">
+        <button class="nav-top__menu"><i class="fas fa-bars"></i></button>
+        <ul class="nav-top__lista">
+          <li class="nav-top__item"><a class="nav-top__link" href="#">Home</a></li>
+          <li class="nav-top__item"><a class="nav-top__link" href="#">Category <i class="fas fa-chevron-down"></i></a></li>
+          <li class="nav-top__item"><a class="nav-top__link" href="#">Products <i class="fas fa-chevron-down"></i></a></li>
+          <li class="nav-top__item"><a class="nav-top__link" href="#">Pages <i class="fas fa-chevron-down"></i></a></li>
+          <li class="nav-top__item"><a class="nav-top__link" href="#">Blog <i class="fas fa-chevron-down"></i></a></li>
+          <li class="nav-top__item"><a class="nav-top__link" href="#">Elements <i class="fas fa-chevron-down"></i></a></li>
+        </ul>
+        <address class="nav-top__telefono">
+          <i class="fas fa-phone"></i>
+          <span>+123 ( 456 ) ( 7890 )</span>
+        </address>
+      </nav>
+
+      <section class="nav-marca">
+        <figure class="marca">
+          <img class="marca__logo" src="img/logo.png" alt="logo foodzy" />
+          <figcaption class="marca__texto">
+            <strong class="marca__nombre">Foodzy</strong>
+            <small class="marca__slogan">A Treasure of Tastes</small>
+          </figcaption>
+        </figure>
+
+        <search class="buscador">
+          <input class="buscador__input" type="text" placeholder="Search For Items..." />
+          <select class="buscador__select">
+            <option>All Categories</option>
+            <option>Dairy &amp; Milk</option>
+            <option>Juice &amp; Drinks</option>
+            <option>Snack &amp; Spice</option>
+          </select>
+          <button class="buscador__btn"><i class="fas fa-search"></i></button>
+        </search>
+
+        <nav class="nav-acciones">
+          <a class="nav-acciones__link" href="#"><i class="far fa-user"></i> Account</a>
+          <a class="nav-acciones__link" href="#"><i class="far fa-heart"></i> Wishlist</a>
+          <a class="nav-acciones__link" href="#"><i class="fas fa-cart-shopping"></i> Cart</a>
+        </nav>
+      </section>
+
+
+      <nav class="breadcrumb" aria-label="Ruta de navegación">
+        <h2 class="breadcrumb__titulo">Product</h2>
+        <span class="breadcrumb__ruta">Home &rsaquo; Product</span>
+      </nav>
+
+    </header>
+
+    <main class="main">
+
+      <div class="contenedor">
+
+        <!-- SIDEBAR: filtros -->
+        <aside class="sidebar">
+          <div class="sidebar__interior">
+
+            <section class="sidebar__seccion">
+              <h3 class="sidebar__titulo">Product Category</h3>
+              <ul class="filtro-lista">
+                <li class="filtro-lista__item">
+                  <label class="filtro-lista__label"><input type="checkbox" /> Juice &amp; Drinks</label>
+                  <span class="filtro-lista__conteo">[20]</span>
+                </li>
+                <li class="filtro-lista__item">
+                  <label class="filtro-lista__label"><input type="checkbox" /> Dairy &amp; Milk</label>
+                  <span class="filtro-lista__conteo">[54]</span>
+                </li>
+                <li class="filtro-lista__item">
+                  <label class="filtro-lista__label"><input type="checkbox" /> Snack &amp; Spice</label>
+                  <span class="filtro-lista__conteo">[84]</span>
+                </li>
+              </ul>
+            </section>
+
+            <section class="sidebar__seccion">
+              <h3 class="sidebar__titulo">Filter By Price</h3>
+              <input class="sidebar__rango" type="range" min="20" max="250" value="200" />
+              <p class="sidebar__precio-texto">Price : $20 – $250</p>
+              <button class="btn btn--primario btn--pequeno">Filter</button>
+            </section>
+
+            <section class="sidebar__seccion">
+              <h3 class="sidebar__titulo">Product Color</h3>
+              <ul class="filtro-colores">
+                <li class="filtro-colores__item">
+                  <label class="filtro-colores__label"><input type="checkbox" /> Blue</label>
+                  <span class="filtro-colores__circulo filtro-colores__circulo--azul"></span>
+                </li>
+                <li class="filtro-colores__item">
+                  <label class="filtro-colores__label"><input type="checkbox" /> Yellow</label>
+                  <span class="filtro-colores__circulo filtro-colores__circulo--amarillo"></span>
+                </li>
+                <li class="filtro-colores__item">
+                  <label class="filtro-colores__label"><input type="checkbox" /> Red</label>
+                  <span class="filtro-colores__circulo filtro-colores__circulo--rojo"></span>
+                </li>
+                <li class="filtro-colores__item">
+                  <label class="filtro-colores__label"><input type="checkbox" /> Green</label>
+                  <span class="filtro-colores__circulo filtro-colores__circulo--verde"></span>
+                </li>
+              </ul>
+            </section>
+
+            <section class="sidebar__seccion">
+              <h3 class="sidebar__titulo">Weight</h3>
+              <ul class="filtro-lista">
+                <li class="filtro-lista__item"><label class="filtro-lista__label"><input type="checkbox" /> 2kg Pack</label></li>
+                <li class="filtro-lista__item"><label class="filtro-lista__label"><input type="checkbox" /> 20kg Pack</label></li>
+                <li class="filtro-lista__item"><label class="filtro-lista__label"><input type="checkbox" /> 30kg Pack</label></li>
+              </ul>
+            </section>
+
+            <section class="sidebar__seccion">
+              <h3 class="sidebar__titulo">Products Tags</h3>
+              <ul class="tags">
+                <li class="tags__item">Vegetables</li>
+                <li class="tags__item">Juice</li>
+                <li class="tags__item">Food</li>
+                <li class="tags__item">Dry Fruits</li>
+                <li class="tags__item">Vegetables</li>
+                <li class="tags__item">Juice</li>
+              </ul>
+            </section>
+
+          </div>
+        </aside>
+
+
+        <section class="producto" aria-label="Detalle del producto">
+
+          <article class="producto__top">
+            <figure class="galeria">
+              <div class="galeria__principal">
+                <img src="img/producto-principal.jpg" alt="Hazelnut & Chocolate Pack" />
+              </div>
+              <ul class="galeria__miniaturas">
+                <li><img class="galeria__thumb galeria__thumb--activo" src="img/thumb-1.jpg" alt="thumb 1" /></li>
+                <li><img class="galeria__thumb" src="img/thumb-2.jpg" alt="thumb 2" /></li>
+                <li><img class="galeria__thumb" src="img/thumb-3.jpg" alt="thumb 3" /></li>
+                <li><img class="galeria__thumb" src="img/thumb-4.jpg" alt="thumb 4" /></li>
+                <li><img class="galeria__thumb" src="img/thumb-5.png" alt="thumb 5" /></li>
+              </ul>
+            </figure>
+
+
+            <div class="producto__info">
+              <h1 class="producto__nombre">Seeds Of Change Oraganic Quinoa, Brown</h1>
+              <p class="producto__descripcion">Lorem ipsum dolor sit amet consectetur adipisicing elit. In, lure minus error doloribus saepe natus?</p>
+
+              <div class="estrellas">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-stroke"></i>
+                <span class="estrellas__resena">( 75 Review )</span>
+              </div>
+
+              <table class="atributos">
+                <tbody>
+                  <tr class="atributos__fila"><th class="atributos__clave">Brand</th><td class="atributos__valor">: ESTA BETTERU CO</td></tr>
+                  <tr class="atributos__fila"><th class="atributos__clave">Flavour</th><td class="atributos__valor">: Super Saver Pack</td></tr>
+                  <tr class="atributos__fila"><th class="atributos__clave">Diet Type</th><td class="atributos__valor">: Vegetarian</td></tr>
+                  <tr class="atributos__fila"><th class="atributos__clave">Weight</th><td class="atributos__valor">: 200 Grams</td></tr>
+                  <tr class="atributos__fila"><th class="atributos__clave">Speciality</th><td class="atributos__valor">: Gluten Free, Sugar Free</td></tr>
+                  <tr class="atributos__fila"><th class="atributos__clave">Info</th><td class="atributos__valor">: Egg Free, Allergen-Free</td></tr>
+                  <tr class="atributos__fila"><th class="atributos__clave">Items</th><td class="atributos__valor">: 1</td></tr>
+                </tbody>
+              </table>
+
+              <p class="precio">
+                <span class="precio__actual">$120.25</span>
+                <span class="precio__tachado">$123.25</span>
+              </p>
+
+              <div class="tallas">
+                <strong class="tallas__etiqueta">Size/Weight :</strong>
+                <button class="tallas__btn tallas__btn--activo">50kg</button>
+                <button class="tallas__btn">80kg</button>
+                <button class="tallas__btn">120kg</button>
+                <button class="tallas__btn">200kg</button>
+              </div>
+
+              <div class="compra">
+                <div class="compra__cantidad">
+                  <input class="compra__numero" type="number" value="1" min="1" />
+                  <div class="compra__controles">
+                    <button class="compra__flecha">&#9650;</button>
+                    <button class="compra__flecha">&#9660;</button>
+                  </div>
+                </div>
+                <button class="btn btn--primario">Add To Cart</button>
+                <button class="btn btn--icono"><i class="far fa-heart"></i></button>
+                <button class="btn btn--icono"><i class="far fa-eye"></i></button>
+              </div>
+            </div>
+
+          </article>
+
+
+          <div class="tabs">
+            <nav class="tabs__nav">
+              <button class="tabs__btn tabs__btn--activo">Description</button>
+              <button class="tabs__btn">Information</button>
+              <button class="tabs__btn">Review</button>
+            </nav>
+            <div class="tabs__contenido">
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error in vero sapiente odio, error dolore vero temporibus consequatur, nobis veniam adit dignissimos consectetur quae in perferendis doloribus debitis corporis, eaque dicta, repellat amet. Illum adipisci vel perferendis dolor!</p>
+              <h4 class="tabs__subtitulo">Packaging &amp; Delivery</h4>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error in vero perferendis dolor! Quis vel consequuntur repellat distinctio rem.</p>
+            </div>
+          </div>
+
+        </section>
+
+      </div>
+
+
+      <section class="populares">
+        <h2 class="populares__titulo">Popular Products</h2>
+        <p class="populares__subtitulo">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et viverra maecenas accumsan lacus vel facilisis.</p>
+
+        <ul class="productos-grid">
+
+          <li class="tarjeta">
+            <figure class="tarjeta__imagen">
+              <img src="img/producto-principal.jpg" alt="Hazelnut Chocolate" />
+            </figure>
+            <span class="tarjeta__categoria">Snacks</span>
+            <div class="estrellas estrellas--pequenas">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-stroke"></i>
+              <span class="estrellas__resena">(4.5)</span>
+            </div>
+            <h4 class="tarjeta__nombre">Best snakes with hazel nut mix pack 200gm</h4>
+            <p class="precio">
+              <span class="precio__actual">$120.25</span>
+              <span class="precio__tachado">$123.25</span>
+            </p>
+          </li>
+
+          <li class="tarjeta">
+            <figure class="tarjeta__imagen">
+              <img src="img/thumb-2.jpg" alt="Sweet Crunchy Nut" />
+            </figure>
+            <span class="tarjeta__categoria">Snacks</span>
+            <div class="estrellas estrellas--pequenas">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span class="estrellas__resena">(5.0)</span>
+            </div>
+            <h4 class="tarjeta__nombre">Sweet snakes crunchy nut mix 250gm pack</h4>
+            <p class="precio">
+              <span class="precio__actual">$100.00</span>
+              <span class="precio__tachado">$110.00</span>
+            </p>
+          </li>
+
+          <li class="tarjeta">
+            <figure class="tarjeta__imagen">
+              <img src="img/lemon.jpg" alt="Lemon Pack" />
+            </figure>
+            <span class="tarjeta__categoria">Snacks</span>
+            <div class="estrellas estrellas--pequenas">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-stroke"></i>
+              <span class="estrellas__resena">(4.5)</span>
+            </div>
+            <h4 class="tarjeta__nombre">Best snakes with hazel nut mix pack 200gm</h4>
+            <p class="precio">
+              <span class="precio__actual">$120.25</span>
+              <span class="precio__tachado">$123.25</span>
+            </p>
+          </li>
+
+          <li class="tarjeta">
+            <figure class="tarjeta__imagen">
+              <img src="img/jugos.jpg" alt="Apple Juice" />
+            </figure>
+            <span class="tarjeta__categoria">Snacks</span>
+            <div class="estrellas estrellas--pequenas">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span class="estrellas__resena">(5.0)</span>
+            </div>
+            <h4 class="tarjeta__nombre">Sweet snakes crunchy nut mix 250gm pack</h4>
+            <p class="precio">
+              <span class="precio__actual">$100.00</span>
+              <span class="precio__tachado">$110.00</span>
+            </p>
+          </li>
+
+        </ul>
+      </section>
+
+    </main>
+
+
+    <footer class="footer">
+
+      <div class="footer__contenido">
+
+        <section class="footer__columna">
+          <figure class="marca marca--footer">
+            <img class="marca__logo marca__logo--footer" src="img/logo.png" alt="logo foodzy" />
+            <figcaption class="marca__texto">
+              <strong class="marca__nombre">Foodzy</strong>
+              <small class="marca__slogan">A Treasure of Tastes</small>
+            </figcaption>
+          </figure>
+          <p class="footer__descripcion">FoodTrave is the biggest market of grocery products. Get your daily needs from our store.</p>
+          <address class="footer__contacto">
+            <ul class="contacto-lista">
+              <li class="contacto-lista__item"><i class="fas fa-location-dot"></i><span>51 Green St. Huntington Ohio beach ontario, NY 11746 KY 4783, USA.</span></li>
+              <li class="contacto-lista__item"><i class="fas fa-envelope"></i><span>example@email.com</span></li>
+              <li class="contacto-lista__item"><i class="fas fa-phone"></i><span>+91 123 4567890</span></li>
+            </ul>
+          </address>
+        </section>
+
+        <section class="footer__columna">
+          <h4 class="footer__titulo">Company</h4>
+          <ul class="footer-links">
+            <li class="footer-links__item"><a class="footer-links__enlace" href="#">About Us</a></li>
+            <li class="footer-links__item"><a class="footer-links__enlace" href="#">Delivery Information</a></li>
+            <li class="footer-links__item"><a class="footer-links__enlace" href="#">Privacy Policy</a></li>
+            <li class="footer-links__item"><a class="footer-links__enlace" href="#">Terms &amp; Conditions</a></li>
+            <li class="footer-links__item"><a class="footer-links__enlace" href="#">Contact Us</a></li>
+            <li class="footer-links__item"><a class="footer-links__enlace" href="#">Support Center</a></li>
+          </ul>
+        </section>
+
+        <section class="footer__columna">
+          <h4 class="footer__titulo">Category</h4>
+          <ul class="footer-links">
+            <li class="footer-links__item"><a class="footer-links__enlace" href="#">Dairy &amp; Bakery</a></li>
+            <li class="footer-links__item"><a class="footer-links__enlace" href="#">Fruits &amp; Vegetable</a></li>
+            <li class="footer-links__item"><a class="footer-links__enlace" href="#">Snack &amp; Spice</a></li>
+            <li class="footer-links__item"><a class="footer-links__enlace" href="#">Juice &amp; Drinks</a></li>
+            <li class="footer-links__item"><a class="footer-links__enlace" href="#">Chicken &amp; Meat</a></li>
+            <li class="footer-links__item"><a class="footer-links__enlace" href="#">Fast Food</a></li>
+          </ul>
+        </section>
+
+        <section class="footer__columna">
+          <h4 class="footer__titulo">Subscribe Our Newsletter</h4>
+          <form class="newsletter">
+            <input class="newsletter__input" type="email" placeholder="Search here..." />
+            <button class="newsletter__btn"><i class="fas fa-paper-plane"></i></button>
+          </form>
+          <nav class="redes-sociales" aria-label="Redes sociales">
+            <a class="redes-sociales__enlace" href="#"><i class="fab fa-facebook-f"></i></a>
+            <a class="redes-sociales__enlace" href="#"><i class="fab fa-x-twitter"></i></a>
+            <a class="redes-sociales__enlace" href="#"><i class="fab fa-dribbble"></i></a>
+            <a class="redes-sociales__enlace" href="#"><i class="fab fa-instagram"></i></a>
+          </nav>
+          <ul class="footer-galeria">
+            <li><img src="img/galeria-1.jpg" alt="galeria 1" /></li>
+            <li><img src="img/galeria-2.jpg" alt="galeria 2" /></li>
+            <li><img src="img/galeria-3.jpg" alt="galeria 3" /></li>
+            <li><img src="img/galeria-4.jpg" alt="galeria 4" /></li>
+            <li><img src="img/galeria-5.jpg" alt="galeria 5" /></li>
+          </ul>
+        </section>
+
+      </div>
+
+      <div class="footer__pie">
+        <p>&copy; 2025 <span class="footer__marca-roja">foodzy</span>, All rights reserved.</p>
+      </div>
+
+    </footer>
+
+  </body>
+</html>
